@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book your lash or brow appointment at Lashed Out. Fill in the enquiry form and we will confirm your slot." />
+  <meta name="keywords" content="book lash appointment, lash booking, Lashed Out enquiry" />
+  <meta name="author" content="[Your Name]" />
+  <title>Book an Appointment | Lashed Out</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Lashed Out</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="enquiry.html" class="active">Book Now</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ PAGE HERO ============ -->
+  <div class="page-hero">
+    <div class="container">
+      <h1>Book an Appointment</h1>
+      <p>Fill in the form below and we will get back to you within 24 hours to confirm your slot.</p>
+    </div>
+  </div>
+
+  <!-- ============ ENQUIRY FORM ============ -->
+  <section>
+    <div class="container">
+      <div class="form-wrapper">
+        <h2 style="color: #5C4A6E; margin-bottom: 0.5rem;">Appointment Enquiry</h2>
+        <p style="color: #888780; font-size: 0.9rem; margin-bottom: 2rem;">Fields marked with <span class="required-star">*</span> are required.</p>
+
+        <!--
+          NOTE FOR PART 3:
+          - Add id="enquiry-form" to the form element
+          - Link js/main.js at the bottom of this page
+          - JS will validate all fields before submission
+          - On valid submission, show a response with estimated cost and availability
+        -->
+        <form action="#" method="POST" novalidate>
+
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullname">Full Name <span class="required-star">*</span></label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. Jane Smith" required />
+            <span class="error-message" id="fullname-error">Please enter your full name.</span>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email">Email Address <span class="required-star">*</span></label>
+            <input type="email" id="email" name="email" placeholder="e.g. jane@example.com" required />
+            <span class="error-message" id="email-error">Please enter a valid email address.</span>
+          </div>
+
+          <!-- Phone + Preferred Date (side by side) -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required-star">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 082 000 0000" required />
+              <span class="error-message" id="phone-error">Please enter a valid phone number.</span>
+            </div>
+            <div class="form-group">
+              <label for="preferred-date">Preferred Date <span class="required-star">*</span></label>
+              <input type="date" id="preferred-date" name="preferred-date" required />
+              <span class="error-message" id="date-error">Please select a preferred date.</span>
+            </div>
+          </div>
+
+          <!-- Service -->
+          <div class="form-group">
+            <label for="service">Service Required <span class="required-star">*</span></label>
+            <select id="service" name="service" required>
+              <option value="">-- Select a service --</option>
+              <option value="classic-lash">Classic Lash Set</option>
+              <option value="hybrid-lash">Hybrid Lash Set</option>
+              <option value="volume-lash">Volume Lash Set</option>
+              <option value="lash-lift">Lash Lift</option>
+              <option value="brow-wax-tint">Eyebrow Wax &amp; Tint</option>
+              <option value="lash-removal">Lash Removal</option>
+            </select>
+            <span class="error-message" id="service-error">Please select a service.</span>
+          </div>
+
+          <!-- How did you hear about us -->
+          <div class="form-group">
+            <label for="referral">How did you hear about us?</label>
+            <select id="referral" name="referral">
+              <option value="">-- Select an option --</option>
+              <option value="instagram">Instagram</option>
+              <option value="tiktok">TikTok</option>
+              <option value="word-of-mouth">Word of mouth / friend</option>
+              <option value="google">Google search</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+            <label for="message">Additional Notes or Questions</label>
+            <textarea id="message" name="message" placeholder="Any allergies, sensitivities, or questions you&#8217;d like us to know about..."></textarea>
+          </div>
+
+          <!-- Submit -->
+          <div style="text-align: center; margin-top: 1.5rem;">
+            <button type="submit" class="btn btn-dark">Send Enquiry</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Lashed Out</a>
+          <p>Premium lash and brow services from a private home studio. Certified, passionate, and dedicated to making you feel your best.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="enquiry.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">44 Buren Street</a></li>
+            <li><a href="mailto:hello@lashedout.co.za">hello@lashedout.co.za</a></li>
+            <li><a href="tel:+27000000000">+27 000 000 0000</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lashed Out. All rights reserved. | Designed by [Your Name]</p>
+      </div>
+    </div>
+  </footer>
+
+  <!--
+    Part 3: Uncomment this when js/main.js is created
+    <script src="js/main.js"></script>
+  -->
+
+</body>
+</html>
